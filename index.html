@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OOPCpure Laboratories · Embedded software, computer vision, embedded AI and AI-managed graphs</title>
+<meta name="description" content="OOPCpure Laboratories: the OOPCpure standard for object-oriented programming in pure C17, computer vision and AI on embedded targets, and knowledge graphs managed by AI. Measured work, open standards, Zlib-licensed code.">
+<link rel="canonical" href="https://www.oopcpurelaboratories.com/">
+<meta name="theme-color" content="#0b0a09">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="OOPCpure Laboratories">
+<meta property="og:title" content="OOPCpure Laboratories">
+<meta property="og:description" content="The OOPCpure standard for object-oriented programming in pure C17, computer vision and AI on embedded targets, and knowledge graphs managed by AI.">
+<meta property="og:url" content="https://www.oopcpurelaboratories.com/">
+<meta property="og:image" content="https://www.oopcpurelaboratories.com/lab/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="OOPCpure Laboratories logo and the four lines of work">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="OOPCpure Laboratories">
+<meta name="twitter:description" content="The OOPCpure standard for pure C17, computer vision and AI on embedded targets, and AI-managed knowledge graphs.">
+<meta name="twitter:image" content="https://www.oopcpurelaboratories.com/lab/og.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "OOPCpure Laboratories",
+  "url": "https://www.oopcpurelaboratories.com/",
+  "logo": "https://www.oopcpurelaboratories.com/lab/og.png",
+  "email": "talkwithus@oopcpure.com",
+  "founder": {"@type": "Person", "name": "Celso de Oliveira", "email": "celso.olvra@oopcpure.com"},
+  "sameAs": [
+    "https://www.oopcpure.com/",
+    "https://github.com/OOPCPure",
+    "https://datatracker.ietf.org/doc/draft-oopcpure-oop-c/"
+  ],
+  "knowsAbout": [
+    "Object-oriented programming in C17",
+    "Embedded software for microcontrollers",
+    "MISRA C",
+    "Computer vision on embedded targets",
+    "Artificial intelligence on embedded targets",
+    "Knowledge graphs managed by artificial intelligence"
+  ],
+  "owns": {
+    "@type": "SoftwareSourceCode",
+    "name": "OOPCpure",
+    "url": "https://www.oopcpure.com/",
+    "codeRepository": "https://github.com/OOPCPure/oopcpurefiles",
+    "license": "https://opensource.org/license/zlib",
+    "citation": "https://datatracker.ietf.org/doc/draft-oopcpure-oop-c/"
+  }
+}
+</script>
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20256%20256%22%20width=%2264%22%20height=%2264%22%20role=%22img%22%20aria-label=%22OOPCpure%20Laboratories%22%3E%20%3Ctitle%3EOOPCpure%20Laboratories%3C/title%3E%20%3Crect%20width=%22256%22%20height=%22256%22%20fill=%22%238a3b12%22/%3E%20%3Cpath%20d=%22M178%2078%20A70%2070%200%201%200%20178%20178%22%20fill=%22none%22%20stroke=%22%23fbfaf7%22%20stroke-width=%2226%22/%3E%20%3Cg%20stroke=%22%23c8102e%22%20stroke-linejoin=%22round%22%20stroke-linecap=%22round%22%3E%20%3Cpolygon%20points=%22128,108%20148,128%20128,148%20108,128%22%20fill=%22%23c8102e%22%20stroke-width=%222%22/%3E%20%3Cpath%20d=%22M141.5%20114.5%20L153.6%20102.4%20M141.5%20141.5%20L153.6%20153.6%20M114.5%20141.5%20L102.4%20153.6%20M114.5%20114.5%20L102.4%20102.4%22%20fill=%22none%22%20stroke-width=%226%22/%3E%20%3C/g%3E%20%3C/svg%3E">
+<link rel="preload" href="lab/fonts/spacegrotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="lab/tema.css">
+<style>
+  .hero { padding:1.4rem 1.6rem 1.6rem; margin:0 0 1.4rem; }
+  .hero .cta { margin:1rem 0 0; }
+  .cta { display:flex; flex-wrap:wrap; gap:.6rem 1rem; align-items:center; }
+  .cta .btn.primary { background:var(--amber); color:var(--bg); font-weight:600; }
+  .cta .btn.primary:hover { background:var(--rust); border-color:var(--rust); }
+  h2 { font:600 1.15rem var(--disp); color:var(--amber); letter-spacing:.06em; margin:2rem 0 .7rem; }
+  h3 { font:600 1rem var(--disp); letter-spacing:.05em; margin:0 0 .5rem; color:var(--fg); }
+  .areas { display:grid; grid-template-columns:repeat(auto-fit, minmax(16rem, 1fr)); gap:.9rem; }
+  .area { padding:1.1rem 1.2rem 1.2rem; }
+  .area .kind { display:inline-block; font:600 .8rem var(--disp); letter-spacing:.1em; padding:.2rem .55rem; border:1px solid var(--amber); color:var(--amber); margin-bottom:.6rem; }
+  .area p { margin:.4rem 0 0; color:var(--muted); font-size:.95rem; }
+  .area ul { margin:.5rem 0 0; padding-left:1.1rem; color:var(--muted); font-size:.95rem; }
+  .area li { margin:.15rem 0; }
+  .area a.more { display:inline-flex; align-items:center; min-height:2.75rem; margin-top:.4rem; font:.9rem var(--mono); }
+  .kpis { display:grid; grid-template-columns:repeat(auto-fit, minmax(10.5rem, 1fr)); gap:.8rem; margin:1rem 0 .6rem; }
+  .kpi { padding:.8rem 1rem; }
+  .kpi b { display:block; font:700 1.9rem var(--disp); color:var(--amber); line-height:1.1; }
+  .kpi span { color:var(--muted); font-size:.9rem; }
+  header.top .brand .lab { margin-left:.45em; font-weight:600; color:var(--muted); letter-spacing:.04em; }
+  .how { display:grid; grid-template-columns:repeat(auto-fit, minmax(20rem, 1fr)); gap:.9rem; }
+  .how div { border:1px solid #2c2721; padding:.8rem 1rem; }
+  .how b { color:var(--fg); font-weight:600; }
+  .how p { margin:.3rem 0 0; color:var(--muted); font-size:.95rem; }
+  .contact { padding:1.1rem 1.3rem 1.3rem; }
+  .contact p { margin:.3rem 0; color:var(--muted); }
+  .contact a.mail { font:600 1.05rem var(--mono); display:inline-flex; align-items:center; min-height:2.75rem; }
+  .by { color:var(--muted); font-size:.95rem; margin:.4rem 0 0; }
+  @media (max-width:600px) {
+    .kpis { grid-template-columns:repeat(2, minmax(0,1fr)); gap:.5rem; }
+    .kpi { padding:.55rem .7rem; }
+    .kpi b { font-size:1.4rem; }
+    .kpi span { font-size:.875rem; }
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="./">OOPC<b>pure</b><span class="lab">Laboratories</span></a>
+  <nav aria-label="Primary">
+    <a class="l" href="#areas" aria-current="page">Areas</a>
+    <a class="l" href="#oopcpure">OOPCpure</a>
+    <a class="l" href="#method">How we work</a>
+    <a class="l" href="#contact">Contact</a>
+    <a class="l" href="https://github.com/OOPCPure">GitHub</a>
+  </nav>
+</div></header>
+
+<main class="wrap" id="content">
+  <div class="tag">OOPCpure Laboratories · embedded software and applied AI</div>
+  <h1>Software for microcontrollers that can be <em>measured, checked and read</em></h1>
+  <div class="frame hero">
+    <p class="lede"><b>OOPCpure Laboratories writes standards, runtimes and tools for embedded systems, and applies them to
+    computer vision, artificial intelligence on embedded targets and knowledge graphs managed by AI.</b> Our public work is
+    the OOPCpure standard: object-oriented programming in pure C17, published as an Internet-Draft, with a four-file runtime,
+    a conformance checker and IDE plug-ins, all under the Zlib licence.</p>
+    <p class="cta">
+      <a class="btn primary" href="https://www.oopcpure.com/">Open the OOPCpure guide</a>
+      <a class="btn" href="https://github.com/OOPCPure/oopcpurefiles">Code on GitHub</a>
+      <a class="btn" href="https://datatracker.ietf.org/doc/draft-oopcpure-oop-c/">Standard on the IETF Datatracker</a>
+    </p>
+  </div>
+
+  <h2 id="areas">Four lines of work</h2>
+  <div class="areas">
+    <section class="frame area" aria-labelledby="a1">
+      <span class="kind">Standard · public</span>
+      <h3 id="a1">OOPCpure: object-oriented programming in pure C17</h3>
+      <p>A standard and a reference runtime for classes, methods, a five-state object life-cycle and validation macros in
+      C17 (ISO/IEC 9899:2018), for any microcontroller whose toolchain supports C17. Strict naming checked by a tool, native
+      Doxygen documentation at three levels, static storage by default, four build levels, and a runtime measured against
+      MISRA C:2025.</p>
+      <a class="more" href="#oopcpure">Figures and downloads ▸</a>
+    </section>
+    <section class="frame area" aria-labelledby="a2">
+      <span class="kind">Applied · embedded</span>
+      <h3 id="a2">Computer vision on embedded targets</h3>
+      <p>Image acquisition, pre-processing and detection pipelines that run on microcontrollers and small application
+      processors, written as OOPCpure classes: each stage is an object with a declared life-cycle, validated parameters and
+      a measured cost in cycles and memory.</p>
+      <ul>
+        <li>Fixed-point and integer kernels, no dynamic allocation in the data path.</li>
+        <li>Every pipeline ships with the command that reproduces its measurements.</li>
+      </ul>
+    </section>
+    <section class="frame area" aria-labelledby="a3">
+      <span class="kind">Applied · embedded</span>
+      <h3 id="a3">Artificial intelligence on embedded targets</h3>
+      <p>Inference of trained models on constrained hardware: quantised networks, decision rules and classifiers wrapped
+      as OOPCpure classes, so that the model, its inputs and its outputs are versioned structs with integrity checks, and
+      the build level decides what is verified at run time.</p>
+      <ul>
+        <li>Model and runtime share one conformance checker and one documentation standard.</li>
+        <li>Accuracy, latency and memory are reported together, never one without the others.</li>
+      </ul>
+    </section>
+    <section class="frame area" aria-labelledby="a4">
+      <span class="kind">Research · AI</span>
+      <h3 id="a4">Knowledge graphs managed by AI</h3>
+      <p>Graphs whose nodes are classes and instances, with single and multiple inheritance, attributes, methods,
+      interfaces and part-of relations, built and maintained by AI agents under gates: every edge carries its provenance,
+      every claim carries the measurement that bought it, and the agent proposes while the owner decides.</p>
+      <ul>
+        <li>The object model of OOPCpure applied to knowledge, not only to code.</li>
+        <li>Negative cases for every rule the agents follow.</li>
+      </ul>
+    </section>
+  </div>
+
+  <h2 id="oopcpure">OOPCpure, in figures</h2>
+  <p class="note">Figures measured on 2026-12-21 against the source tree; the commands that reproduce each one are on the
+  <a href="https://www.oopcpure.com/#kpis">OOPCpure guide</a>, under «How these figures were measured».</p>
+  <section class="kpis" aria-label="Measured figures">
+    <div class="frame kpi"><b>69</b><span>pages in the standard (draft -05)</span></div>
+    <div class="frame kpi"><b>14</b><span>public drafts</span></div>
+    <div class="frame kpi"><b>4</b><span>runtime files</span></div>
+    <div class="frame kpi"><b>5</b><span>life-cycle states</span></div>
+    <div class="frame kpi"><b>5,529</b><span>LibVnd test cases, 0 failing</span></div>
+    <div class="frame kpi"><b>44</b><span>MISRA C:2025 locations, all with a recorded deviation</span></div>
+  </section>
+  <p class="cta">
+    <a class="btn primary" href="https://www.oopcpure.com/#download">Get the runtime</a>
+    <a class="btn" href="https://www.oopcpure.com/#ext">IDE plug-ins</a>
+    <a class="btn" href="https://www.oopcpure.com/oopc/map.html">Walk the map</a>
+  </p>
+
+  <h2 id="method">How we work</h2>
+  <div class="how">
+    <div><b>Nothing is claimed without a measurement.</b><p>Every number we publish carries its denominator, its date and
+    the command that reproduces it. A figure that cannot be reproduced is not published.</p></div>
+    <div><b>Standards first, tools second.</b><p>The rule is written before the tool that enforces it; the tool refuses
+    what the rule forbids and says what to do instead. OOPCpure is written as an Internet-Draft for that reason.</p></div>
+    <div><b>Every rule has a negative case.</b><p>A checker that never fails proves nothing. Each rule ships with the
+    input that must fail it, and the suite runs both directions.</p></div>
+    <div><b>The owner decides; the machine prepares.</b><p>AI agents in our workflow propose, measure and document.
+    Publishing, signing and accepting a change are human acts, recorded with the words that ordered them.</p></div>
+    <div><b>Open where it is useful.</b><p>The standard, the runtime, the examples and the plug-ins are public under the
+    Zlib licence. No account, no tracking on our sites.</p></div>
+    <div><b>Third-party code stays third-party.</b><p>Vendor SDKs are read, never redistributed; our work changes the form
+    of the code, not its licence.</p></div>
+  </div>
+
+  <h2 id="contact">Contact</h2>
+  <div class="frame contact">
+    <p>Projects, conformance questions, SDK conversions and collaboration:</p>
+    <a class="mail" href="mailto:talkwithus@oopcpure.com">talkwithus@oopcpure.com</a>
+    <p class="by">Founder: Celso de Oliveira · OOPCpure Laboratories · Brazil · last updated 2026-12-22.</p>
+  </div>
+</main>
+
+<footer><div class="wrap">
+  <nav aria-label="Footer">
+    <a href="https://www.oopcpure.com/">oopcpure.com</a> ·
+    <a href="https://github.com/OOPCPure">GitHub</a> ·
+    <a href="https://datatracker.ietf.org/doc/draft-oopcpure-oop-c/">IETF draft</a> ·
+    <a href="llms.txt">llms.txt</a>
+  </nav>
+  <p>OOPCpure Laboratories. OOPCpure code is released under the Zlib licence. Fonts: Orbitron and Space Grotesk, SIL Open Font License.</p>
+</div></footer>
+</body>
+</html>
