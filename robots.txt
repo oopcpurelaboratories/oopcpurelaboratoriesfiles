@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://www.oopcpurelaboratories.com/sitemap.xml
